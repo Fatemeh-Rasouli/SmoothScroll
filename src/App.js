@@ -1,6 +1,7 @@
 import { use, useEffect, useState } from 'react';
 import './index.css';
-import { FaChevronUp } from "react-icons/fa";
+import { FaChevronUp } from "react-icons/fa"
+
 
 function App() {
   const [showBtn,setShowBtn]=useState(false)
@@ -14,9 +15,11 @@ function App() {
     })
 
   },[])
+  
   const scroolTopBtn =()=>{
     window.scroll({top : 0,behavior: "smooth"});
   }
+  
   return (
     <>
       <section id="sectionOne">بخش اول</section>
